@@ -67,27 +67,31 @@ public class DialogueBox : MonoBehaviour
             }
         }
 
+
         if (profile != null &&
             profile.standingSprites != null &&
             line.standingSpriteIndex >= 0 &&
             line.standingSpriteIndex < profile.standingSprites.Length &&
-            profile.standingSprites[line.standingSpriteIndex] != null)
+            profile.standingSprites[line.standingSpriteIndex] != null &&
+            profile.standingSprites[line.standingSpriteIndex].sprite != null)
         {
-            standingImage.sprite =
+            StandingImageData data =
                 profile.standingSprites[line.standingSpriteIndex];
 
+            standingImage.sprite = data.sprite;
             standingImage.gameObject.SetActive(true);
 
             RectTransform rt =
                 standingImage.GetComponent<RectTransform>();
 
-            rt.anchoredPosition = profile.position;
-            rt.sizeDelta = profile.size;
+            rt.anchoredPosition = data.position;
+            rt.sizeDelta = data.size;
         }
         else
         {
             standingImage.gameObject.SetActive(false);
         }
+
 
         bool last = index == current.lines.Length - 1;
 

@@ -10,4 +10,5 @@ public class DialogueLine
 
     [Min(0)]
     public int standingSpriteIndex;
+    public Sprite portrait;
 }

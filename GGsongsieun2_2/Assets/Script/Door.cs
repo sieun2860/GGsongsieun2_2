@@ -27,10 +27,20 @@ public class Door : MonoBehaviour
     public void Use()
     {
         Inventory inventory = player.GetComponent<Inventory>();
-        if (inventory.keys >= needKeys)
+
+        if (needKeys <= 0)
+        {
+            player.position = target.position;
+            return;
+        }
+
+        if (inventory.UseKey())
         {
             player.position = target.position;
         }
-        else { lockedTalk.Say(); }
+        else
+        {
+            lockedTalk.Say();
+        }
     }
 }

@@ -1,7 +1,8 @@
 using UnityEngine;
 public static class GameData
 {
-    public static int maxHp = 10;
+    public static int maxHp = 10; 
+    public static int keys = 0;
     public static int hp = 10;
     public static int attack = 2;
     public static int potions = 0;
@@ -13,5 +14,6 @@ public static class GameData
         hp = 10;
         attack = 2;
         potions = 0;
+        keys = 0;
     }
 }

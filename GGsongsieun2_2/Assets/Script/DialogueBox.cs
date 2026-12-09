@@ -4,12 +4,14 @@ using TMPro;
 public class DialogueBox : MonoBehaviour
 {
     public GameObject panel;
+    public GameObject namePanel;
     public TMP_Text nameText;
     public TMP_Text bodyText;
     public GameObject choicePanel;
     public TMP_Text choiceText1;
     public TMP_Text choiceText2;
     public bool isOpen = false;
+    public AudioSource dialogueSound;
     public Talk nearTalk;
     public Door nearDoor;
     public StandingProfile[] standingProfiles;
@@ -50,7 +52,34 @@ public class DialogueBox : MonoBehaviour
     {
         DialogueLine line = current.lines[index];
 
-        nameText.text = line.speaker;
+        // 효과음 재생
+        if (line.soundEffect != null && dialogueSound != null)
+        {
+            dialogueSound.PlayOneShot(line.soundEffect);
+        }
+
+        // 지정한 BGM 정지
+        if (line.stopSoundSource != null)
+        {
+            line.stopSoundSource.Stop();
+        }
+
+        // 지정한 BGM 재생
+        if (line.soundSource != null)
+        {
+            line.soundSource.Play();
+        }
+
+        // 화자 이름이 있는지 확인
+        bool hasSpeaker = !string.IsNullOrWhiteSpace(line.speaker);
+
+        // 이름이 있을 때만 이름칸 표시
+        namePanel.SetActive(hasSpeaker);
+
+        // 이름 설정
+        nameText.text = hasSpeaker ? line.speaker : "";
+
+        // 대사 설정
         bodyText.text = line.text;
 
         StandingProfile profile = null;
@@ -104,8 +133,14 @@ public class DialogueBox : MonoBehaviour
     {
         index += 1;
         if (index < current.lines.Length) { ShowLine(); }
-        else { Close(); }
+        else
+        {
+            Talk ended = current;
+            Close();
+            ended.onEnd.Invoke();
+        }
     }
+
     void ShowChoices()
     {
         choosing = true;

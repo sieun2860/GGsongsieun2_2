@@ -9997,6 +9997,23 @@ MonoBehaviour:
   chaseRange: 5
   player: {fileID: 794846450}
   dialogueBox: {fileID: 1080523955}
+  downSprites:
+  - {fileID: -1764861355165281556, guid: 990a587945cb1e6449b75401fde9532c, type: 3}
+  - {fileID: -8186818784870108380, guid: 990a587945cb1e6449b75401fde9532c, type: 3}
+  - {fileID: 2846075418831631254, guid: 990a587945cb1e6449b75401fde9532c, type: 3}
+  upSprites:
+  - {fileID: 1798820352, guid: 990a587945cb1e6449b75401fde9532c, type: 3}
+  - {fileID: -1894185255, guid: 990a587945cb1e6449b75401fde9532c, type: 3}
+  - {fileID: 1861528553, guid: 990a587945cb1e6449b75401fde9532c, type: 3}
+  leftSprites:
+  - {fileID: 4553880825338367202, guid: 990a587945cb1e6449b75401fde9532c, type: 3}
+  - {fileID: -4303277433882372487, guid: 990a587945cb1e6449b75401fde9532c, type: 3}
+  - {fileID: 2000699773613382763, guid: 990a587945cb1e6449b75401fde9532c, type: 3}
+  rightSprites:
+  - {fileID: 3634851776768622309, guid: 990a587945cb1e6449b75401fde9532c, type: 3}
+  - {fileID: 7176624334781191750, guid: 990a587945cb1e6449b75401fde9532c, type: 3}
+  - {fileID: 1112853579, guid: 990a587945cb1e6449b75401fde9532c, type: 3}
+  frameTime: 0.1
 --- !u!58 &204532792
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -19904,7 +19921,7 @@ Transform:
   m_GameObject: {fileID: 547057810}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 68.09, y: -24.22, z: 0}
+  m_LocalPosition: {x: 68.09, y: -24.1, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -57043,7 +57060,7 @@ Transform:
   m_GameObject: {fileID: 1510701933}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 69.339, y: -24.22, z: 0}
+  m_LocalPosition: {x: 69.339, y: -24.1, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -74368,6 +74385,23 @@ MonoBehaviour:
   chaseRange: 5
   player: {fileID: 794846450}
   dialogueBox: {fileID: 1080523955}
+  downSprites:
+  - {fileID: -8186818784870108380, guid: 990a587945cb1e6449b75401fde9532c, type: 3}
+  - {fileID: -1764861355165281556, guid: 990a587945cb1e6449b75401fde9532c, type: 3}
+  - {fileID: 2846075418831631254, guid: 990a587945cb1e6449b75401fde9532c, type: 3}
+  upSprites:
+  - {fileID: 1798820352, guid: 990a587945cb1e6449b75401fde9532c, type: 3}
+  - {fileID: -1894185255, guid: 990a587945cb1e6449b75401fde9532c, type: 3}
+  - {fileID: 1861528553, guid: 990a587945cb1e6449b75401fde9532c, type: 3}
+  leftSprites:
+  - {fileID: 4553880825338367202, guid: 990a587945cb1e6449b75401fde9532c, type: 3}
+  - {fileID: -4303277433882372487, guid: 990a587945cb1e6449b75401fde9532c, type: 3}
+  - {fileID: 2000699773613382763, guid: 990a587945cb1e6449b75401fde9532c, type: 3}
+  rightSprites:
+  - {fileID: 3634851776768622309, guid: 990a587945cb1e6449b75401fde9532c, type: 3}
+  - {fileID: 7176624334781191750, guid: 990a587945cb1e6449b75401fde9532c, type: 3}
+  - {fileID: 1112853579, guid: 990a587945cb1e6449b75401fde9532c, type: 3}
+  frameTime: 0.1
 --- !u!58 &1919051916
 CircleCollider2D:
   m_ObjectHideFlags: 0
